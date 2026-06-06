@@ -1,0 +1,23 @@
+{
+  "stage_id": "0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT",
+  "created_at": "20260607_072548",
+  "root": "D:\\Documents\\SmartEdu\\xiaobei-core",
+  "external_report_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT_20260607_072548",
+  "zip_file": "preset_library_workbench_readonly_binding_schema_contract_0960B_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_library_workbench_readonly_binding_schema_contract_0960B.md",
+    "docs/foundation/preset_library_workbench_readonly_binding_schema_contract_0960B.json",
+    "docs/foundation/preset_library_workbench_readonly_binding_schema_0960B.json",
+    "scripts/validate_preset_library_workbench_readonly_binding_schema_contract_0960B.py",
+    "reports/0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT/preset_library_workbench_readonly_binding_schema_contract_0960B_result.json",
+    "reports/0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT/preset_library_workbench_readonly_binding_schema_contract_0960B_checklist.json",
+    "reports/0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT/preset_library_workbench_readonly_binding_schema_contract_0960B_report.md",
+    "reports/0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT/preset_library_workbench_readonly_binding_schema_contract_0960B_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true,
+  "final_status": "CONTRACT_PASS",
+  "next_stage": "0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY",
+  "next_stage_requires_explicit_decision": true
+}

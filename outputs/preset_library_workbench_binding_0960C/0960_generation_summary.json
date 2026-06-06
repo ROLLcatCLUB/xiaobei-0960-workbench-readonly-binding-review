@@ -1,0 +1,62 @@
+{
+  "timestamp": "20260607_072548",
+  "created": {
+    "0960A": {
+      "slug": "preset_library_workbench_readonly_binding_or_hold_gate_0960A",
+      "external": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE_20260607_072548",
+      "status": "PASS"
+    },
+    "0960B": {
+      "slug": "preset_library_workbench_readonly_binding_schema_contract_0960B",
+      "external": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT_20260607_072548",
+      "status": "CONTRACT_PASS"
+    },
+    "0960C": {
+      "slug": "preset_library_workbench_readonly_binding_candidate_apply_0960C",
+      "external": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY_20260607_072548",
+      "status": "PASS"
+    },
+    "0960D": {
+      "slug": "preset_library_workbench_readonly_binding_candidate_smoke_0960D",
+      "external": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960D_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_SMOKE_20260607_072548",
+      "status": "PASS"
+    },
+    "0960E": {
+      "slug": "preset_library_workbench_readonly_binding_v0_seal_0960E",
+      "external": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL_20260607_072548",
+      "status": "SEALED"
+    }
+  },
+  "zip_infos": {
+    "0960A": {
+      "path": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE_20260607_072548\\preset_library_workbench_readonly_binding_or_hold_gate_0960A_review_package.zip",
+      "sha256": "53ffe8e21fc187184e0c8013e0130b2d29e0a00c8532a616422cf4ee478c6ab7",
+      "entry_count": 7,
+      "external_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE_20260607_072548"
+    },
+    "0960B": {
+      "path": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT_20260607_072548\\preset_library_workbench_readonly_binding_schema_contract_0960B_review_package.zip",
+      "sha256": "b61521d39d86c1192b7eca225b00f14bcba4eefc0fcf4a8b316277b1b002fb39",
+      "entry_count": 8,
+      "external_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT_20260607_072548"
+    },
+    "0960C": {
+      "path": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY_20260607_072548\\preset_library_workbench_readonly_binding_candidate_apply_0960C_review_package.zip",
+      "sha256": "aaf2d0dd97d54d67d7eac2dbfe2db4782dca3879b73ec608d48c538b5c5b4048",
+      "entry_count": 10,
+      "external_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY_20260607_072548"
+    },
+    "0960D": {
+      "path": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960D_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_SMOKE_20260607_072548\\preset_library_workbench_readonly_binding_candidate_smoke_0960D_review_package.zip",
+      "sha256": "ec4676784842332be33ddee4b31752caa237deaee0905d1f088c0481e400fa10",
+      "entry_count": 10,
+      "external_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960D_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_SMOKE_20260607_072548"
+    },
+    "0960E": {
+      "path": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL_20260607_072548\\preset_library_workbench_readonly_binding_v0_seal_0960E_review_package.zip",
+      "sha256": "77ba22839f452cce4f8cf2a77c79079a1923a9e4f0221b97f82c9945a0b52a17",
+      "entry_count": 10,
+      "external_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL_20260607_072548"
+    }
+  }
+}

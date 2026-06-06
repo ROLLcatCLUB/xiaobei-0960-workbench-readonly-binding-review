@@ -1,0 +1,25 @@
+{
+  "stage_id": "0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY",
+  "created_at": "20260607_072548",
+  "root": "D:\\Documents\\SmartEdu\\xiaobei-core",
+  "external_report_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY_20260607_072548",
+  "zip_file": "preset_library_workbench_readonly_binding_candidate_apply_0960C_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_library_workbench_readonly_binding_candidate_apply_0960C.md",
+    "docs/foundation/preset_library_workbench_readonly_binding_candidate_apply_0960C.json",
+    "docs/foundation/preset_library_workbench_readonly_binding_schema_0960B.json",
+    "outputs/preset_library_workbench_binding_0960C/readonly_workbench_binding_candidates_0960C.json",
+    "outputs/preset_library_workbench_binding_0960C/excluded_workbench_binding_candidates_0960C.json",
+    "scripts/validate_preset_library_workbench_readonly_binding_candidate_apply_0960C.py",
+    "reports/0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY/preset_library_workbench_readonly_binding_candidate_apply_0960C_result.json",
+    "reports/0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY/preset_library_workbench_readonly_binding_candidate_apply_0960C_checklist.json",
+    "reports/0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY/preset_library_workbench_readonly_binding_candidate_apply_0960C_report.md",
+    "reports/0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY/preset_library_workbench_readonly_binding_candidate_apply_0960C_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true,
+  "final_status": "PASS",
+  "next_stage": "0960D_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_SMOKE",
+  "next_stage_requires_explicit_decision": true
+}

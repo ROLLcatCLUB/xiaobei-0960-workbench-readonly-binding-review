@@ -1,0 +1,22 @@
+{
+  "stage_id": "0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE",
+  "created_at": "20260607_072548",
+  "root": "D:\\Documents\\SmartEdu\\xiaobei-core",
+  "external_report_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE_20260607_072548",
+  "zip_file": "preset_library_workbench_readonly_binding_or_hold_gate_0960A_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_library_workbench_readonly_binding_or_hold_gate_0960A.md",
+    "docs/foundation/preset_library_workbench_readonly_binding_or_hold_gate_0960A.json",
+    "scripts/validate_preset_library_workbench_readonly_binding_or_hold_gate_0960A.py",
+    "reports/0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE/preset_library_workbench_readonly_binding_or_hold_gate_0960A_result.json",
+    "reports/0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE/preset_library_workbench_readonly_binding_or_hold_gate_0960A_checklist.json",
+    "reports/0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE/preset_library_workbench_readonly_binding_or_hold_gate_0960A_report.md",
+    "reports/0960A_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_OR_HOLD_GATE/preset_library_workbench_readonly_binding_or_hold_gate_0960A_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true,
+  "final_status": "PASS",
+  "next_stage": "0960B_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_SCHEMA_CONTRACT",
+  "next_stage_requires_explicit_decision": true
+}

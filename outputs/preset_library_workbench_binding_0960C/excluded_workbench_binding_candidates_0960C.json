@@ -1,0 +1,88 @@
+{
+  "stage_id": "0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY",
+  "source_stage": "0959C_PRESET_LIBRARY_REGISTRY_READONLY_CANDIDATE_APPLY",
+  "excluded_count": 5,
+  "excluded": [
+    {
+      "source_preset_scheme_id": "synthetic_blocked_by_admin_missing_preset_v1",
+      "candidate_status": "excluded_blocked_by_registry_gate",
+      "blocked_reasons": [
+        "admin_missing"
+      ],
+      "readonly": true,
+      "workbench_binding_candidate_created": false,
+      "route_created": false,
+      "import_created": false,
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "registry_store_write_allowed": false,
+      "provider_call_allowed": false,
+      "memory_write_allowed": false
+    },
+    {
+      "source_preset_scheme_id": "synthetic_blocked_by_conflict_preset_v1",
+      "candidate_status": "excluded_blocked_by_registry_gate",
+      "blocked_reasons": [
+        "conflict"
+      ],
+      "readonly": true,
+      "workbench_binding_candidate_created": false,
+      "route_created": false,
+      "import_created": false,
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "registry_store_write_allowed": false,
+      "provider_call_allowed": false,
+      "memory_write_allowed": false
+    },
+    {
+      "source_preset_scheme_id": "synthetic_blocked_by_missing_rollback_preset_v1",
+      "candidate_status": "excluded_blocked_by_registry_gate",
+      "blocked_reasons": [
+        "missing_rollback"
+      ],
+      "readonly": true,
+      "workbench_binding_candidate_created": false,
+      "route_created": false,
+      "import_created": false,
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "registry_store_write_allowed": false,
+      "provider_call_allowed": false,
+      "memory_write_allowed": false
+    },
+    {
+      "source_preset_scheme_id": "synthetic_blocked_by_memory_boundary_preset_v1",
+      "candidate_status": "excluded_blocked_by_registry_gate",
+      "blocked_reasons": [
+        "memory_boundary"
+      ],
+      "readonly": true,
+      "workbench_binding_candidate_created": false,
+      "route_created": false,
+      "import_created": false,
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "registry_store_write_allowed": false,
+      "provider_call_allowed": false,
+      "memory_write_allowed": false
+    },
+    {
+      "source_preset_scheme_id": "synthetic_blocked_by_provider_boundary_preset_v1",
+      "candidate_status": "excluded_blocked_by_registry_gate",
+      "blocked_reasons": [
+        "provider_boundary"
+      ],
+      "readonly": true,
+      "workbench_binding_candidate_created": false,
+      "route_created": false,
+      "import_created": false,
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "registry_store_write_allowed": false,
+      "provider_call_allowed": false,
+      "memory_write_allowed": false
+    }
+  ],
+  "final_status": "PASS"
+}

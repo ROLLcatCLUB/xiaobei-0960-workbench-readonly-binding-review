@@ -1,0 +1,72 @@
+{
+  "stage_id": "0960C_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_CANDIDATE_APPLY",
+  "source_stage": "0959C_PRESET_LIBRARY_REGISTRY_READONLY_CANDIDATE_APPLY",
+  "candidate_count": 1,
+  "excluded_count": 5,
+  "candidates": [
+    {
+      "workbench_binding_candidate_id": "readonly_workbench_binding_candidate_synthetic_eligible_for_publish_gate_preset_v1",
+      "source_registry_candidate_id": "readonly_registry_candidate_synthetic_eligible_for_publish_gate_preset_v1",
+      "source_preset_scheme_id": "synthetic_eligible_for_publish_gate_preset_v1",
+      "binding_surface": "preset_library_panel_candidate",
+      "candidate_status": "readonly_workbench_binding_candidate",
+      "readonly": true,
+      "visible_to_ordinary_teacher": true,
+      "visible_to_agent": true,
+      "allowed_workbench_actions": [
+        "view_preset_preview",
+        "ask_xiaobei_to_explain",
+        "select_as_draft_preference"
+      ],
+      "forbidden_workbench_actions": [
+        "publish_preset",
+        "activate_preset",
+        "write_registry",
+        "create_route",
+        "create_import",
+        "modify_index_html",
+        "call_provider",
+        "write_memory"
+      ],
+      "route_created": false,
+      "import_created": false,
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "backend_endpoint_created": false,
+      "registry_store_write_allowed": false,
+      "provider_call_allowed": false,
+      "memory_write_allowed": false,
+      "audit_refs": [
+        "0959E_PRESET_LIBRARY_REGISTRY_READONLY_V0_SEAL"
+      ]
+    }
+  ],
+  "real_workbench_binding_created": false,
+  "workbench_binding_store_written": false,
+  "index_html_modified": false,
+  "frontend_runtime_modified": false,
+  "frontend_modified": false,
+  "backend_modified": false,
+  "runtime_modified": false,
+  "endpoint_created": false,
+  "route_created": false,
+  "import_created": false,
+  "server_modified": false,
+  "real_registry_entry_created": false,
+  "registry_store_written": false,
+  "preset_library_store_written": false,
+  "provider_called": false,
+  "retrieval_enabled": false,
+  "provider_context_injection": false,
+  "memory_store_written": false,
+  "memory_read": false,
+  "memory_write": false,
+  "active_preset_scheme_created": false,
+  "published_preset_scheme_created": false,
+  "agent_published": false,
+  "agent_activated": false,
+  "ordinary_teacher_activated": false,
+  "admin_publish_performed": false,
+  "admin_activation_performed": false,
+  "final_status": "PASS"
+}

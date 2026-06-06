@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "preset_library_workbench_readonly_binding_schema_0960B",
+  "title": "Preset Library Workbench Readonly Binding Candidate Schema 0960B",
+  "type": "object",
+  "required": [
+    "workbench_binding_candidate_id",
+    "source_registry_candidate_id",
+    "source_preset_scheme_id",
+    "binding_surface",
+    "candidate_status",
+    "readonly",
+    "visible_to_ordinary_teacher",
+    "visible_to_agent",
+    "allowed_workbench_actions",
+    "forbidden_workbench_actions",
+    "route_created",
+    "import_created",
+    "index_html_modified",
+    "frontend_runtime_modified",
+    "backend_endpoint_created",
+    "registry_store_write_allowed",
+    "provider_call_allowed",
+    "memory_write_allowed",
+    "audit_refs"
+  ],
+  "properties": {
+    "workbench_binding_candidate_id": {
+      "type": "string"
+    },
+    "source_registry_candidate_id": {
+      "type": "string"
+    },
+    "source_preset_scheme_id": {
+      "type": "string"
+    },
+    "binding_surface": {
+      "enum": [
+        "preset_library_panel_candidate"
+      ]
+    },
+    "candidate_status": {
+      "enum": [
+        "readonly_workbench_binding_candidate",
+        "excluded_no_registry_candidate",
+        "excluded_blocked_by_registry_gate"
+      ]
+    },
+    "readonly": {
+      "const": true
+    },
+    "visible_to_ordinary_teacher": {
+      "type": "boolean"
+    },
+    "visible_to_agent": {
+      "type": "boolean"
+    },
+    "allowed_workbench_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "forbidden_workbench_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "route_created": {
+      "const": false
+    },
+    "import_created": {
+      "const": false
+    },
+    "index_html_modified": {
+      "const": false
+    },
+    "frontend_runtime_modified": {
+      "const": false
+    },
+    "backend_endpoint_created": {
+      "const": false
+    },
+    "registry_store_write_allowed": {
+      "const": false
+    },
+    "provider_call_allowed": {
+      "const": false
+    },
+    "memory_write_allowed": {
+      "const": false
+    },
+    "audit_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

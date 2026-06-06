@@ -1,0 +1,25 @@
+{
+  "stage_id": "0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL",
+  "created_at": "20260607_072548",
+  "root": "D:\\Documents\\SmartEdu\\xiaobei-core",
+  "external_report_dir": "D:\\Documents\\SmartEdu\\xiaobei-core-external-reports\\0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL_20260607_072548",
+  "zip_file": "preset_library_workbench_readonly_binding_v0_seal_0960E_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_library_workbench_readonly_binding_v0_seal_0960E.md",
+    "docs/foundation/preset_library_workbench_readonly_binding_v0_seal_0960E.json",
+    "docs/foundation/preset_library_workbench_readonly_binding_schema_0960B.json",
+    "outputs/preset_library_workbench_binding_0960C/readonly_workbench_binding_candidates_0960C.json",
+    "outputs/preset_library_workbench_binding_0960C/excluded_workbench_binding_candidates_0960C.json",
+    "scripts/validate_preset_library_workbench_readonly_binding_v0_seal_0960E.py",
+    "reports/0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL/preset_library_workbench_readonly_binding_v0_seal_0960E_result.json",
+    "reports/0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL/preset_library_workbench_readonly_binding_v0_seal_0960E_checklist.json",
+    "reports/0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL/preset_library_workbench_readonly_binding_v0_seal_0960E_report.md",
+    "reports/0960E_PRESET_LIBRARY_WORKBENCH_READONLY_BINDING_V0_SEAL/preset_library_workbench_readonly_binding_v0_seal_0960E_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true,
+  "final_status": "SEALED",
+  "next_stage": "0961A_PRESET_LIBRARY_WORKBENCH_VISIBLE_PREVIEW_OR_HOLD_GATE",
+  "next_stage_requires_explicit_decision": true
+}
